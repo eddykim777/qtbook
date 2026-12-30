@@ -1,38 +1,27 @@
-# Qt Korea Developer Commnunity
-- [https://www.qt-dev.com](https://www.qt-dev.com)
+# Qt Korea Developer Community: Qt Books and Examples
 
-## The latest version 
-- Korean: 2.0
-- English: 2.0
+Free books on Qt 6, QML, and Qt for WebAssembly, in Korean and English, with example code.
 
-## Qt book type and source code type 
+Community website: [www.qt-dev.com](https://www.qt-dev.com)
 
-### The latest Korean books 
+## Latest version: 2.0
 
-[Qt]
-- Qt book: v2.0_Qt_6_Programming_[Korean]_2024.06.13.pdf
-- Qt book's example: v2.0_Qt_6_Programming_Examples_2024.06.13.zip
+| Book | Korean | English | Examples |
+|---|---|---|---|
+| Qt 6 Programming | [PDF](v2.0_July%2021,%202024/v2.0_Qt_6_Programming_%5BKorean%5D_2024.06.13.pdf) | [PDF](v2.0_July%2021,%202024/v2.0_Qt_6_Programming_%5BEnglish%5D_2024.06.13.pdf) | [ZIP](v2.0_July%2021,%202024/v2.0_Qt_6_Programming_Examples_2024.06.13.zip) |
+| QML | [PDF](v2.0_July%2021,%202024/v2.0_QML_%5BKorean%5D_2024.06.13.pdf) | [PDF](v2.0_July%2021,%202024/v2.0_QML_%5BEnglish%5D_2024.06.13.pdf) | [ZIP](v2.0_July%2021,%202024/v2.0_QML_Examples_2024.06.13.zip) |
+| Qt for WebAssembly | [PDF](v2.0_July%2021,%202024/v2.0_Qt_for_WebAssembly_%5BKorean%5D_2024.07.21.pdf) | [PDF](v2.0_July%2021,%202024/v2.0_Qt_for_WebAssembly_%5BEnglish%5D_2024.07.21.pdf) | [ZIP](v2.0_July%2021,%202024/v2.0_Qt_for_WebAssembly_Examples_2024.07.21.zip) |
 
-[QML]
-- QML book: v2.0_QML_[Korean]_2024.06.13.pdf
-- QML book's example: v2.0_QML_Examples_2024.06.13.zip
+Earlier versions, from 0.9 (2014) to 1.6 (2022), are in the version folders of this repository.
 
-[Qt for WebAssembly]
-- Qt for WebAssembly: v2.0_Qt_for_WebAssembly_[Korean]_2024.07.21.pdf
-- Qt for WebAssembly's example: v2.0_Qt_for_WebAssembly_Examples_2024.07.21
+## Contributing
 
+Found an error in a book or an example? Please [open an issue](https://github.com/eddykim777/qtbook/issues) with the book title, version, and page or example path. Pull requests are welcome.
 
+## License
 
-### The latest English books
+- **Example code:** the original example code is released under the [MIT License](LICENSE).
+- **Third-party components:** some examples include code, fonts, or libraries under other licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Books (PDF):** Copyright (c) Dae jin Kim. The books are free to download and read, and are not covered by the MIT License.
 
-[Qt]
-- Qt book: v2.0_Qt_6_Programming_[English]_2024.06.13.pdf
-- Qt book's example: v2.0_Qt_6_Programming_Examples_2024.06.13.zip
-
-[QML]
-- QML book: v2.0_QML_[English]_2024.06.13.pdf
-- QML book's example: v2.0_QML_Examples_2024.06.13.zip
-
-[Qt for WebAssembly]
-- Qt for WebAssembly: v2.0_Qt_for_WebAssembly_[English]_2024.07.21.pdf
-- Qt for WebAssembly's example: v2.0_Qt_for_WebAssembly_Examples_2024.07.21
+Qt is a trademark of The Qt Company Ltd. This is an independent community project.
